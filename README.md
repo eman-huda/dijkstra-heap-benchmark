@@ -41,7 +41,7 @@ src/
 Requires Python 3 and Git.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/dijkstra-heap-benchmark.git
+git clone https://github.com/eman-huda/dijkstra-heap-benchmark.git
 cd dijkstra-heap-benchmark
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
