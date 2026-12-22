@@ -159,10 +159,5 @@ These timings come from one set of runs on road network data. They will differ o
 - Memory is measured as the change in process memory, so small runs can report 0 MB.
 - All-pairs runs are sequential.
 
-## Contributors
-
-- Eman Ul Huda
-- Maryam Fatima
-- Eman Ihsan
 
 Built for the Design and Analysis of Algorithms course at the National University of Computer and Emerging Sciences, Islamabad.
