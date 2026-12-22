@@ -156,8 +156,6 @@ These timings come from one set of runs on road network data. They will differ o
 - Height sampling inflates the total runtime of the Fibonacci heap, as described above.
 - Hollow heap height is an estimate based on the rank of the root.
 - Hollow heap drawings are not supported yet.
-- Memory is measured as the change in process memory, so small runs can report 0 MB.
-- All-pairs runs are sequential.
 
 
 Built for the Design and Analysis of Algorithms course at the National University of Computer and Emerging Sciences, Islamabad.
